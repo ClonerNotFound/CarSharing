@@ -1,0 +1,137 @@
+seo:
+  title: CarShare — Аренда авто рядом с вами
+  description: Быстрый каршеринг в вашем городе. Найдите, забронируйте и поезжайте за 2 минуты. Электрические и бензиновые авто, страховка включена.
+
+# Главный заголовок ( \n = перенос строки)
+title: "Поезжай прямо сейчас.\nБез ключей, без очередей."
+description: Найдите свободный автомобиль на карте, откройте его через приложение и начинайте поездку. Поминутная и почасовая оплата, страховка и топливо включены.
+
+hero:
+  headline: "🎉 Новый год — новые тарифы: от 8 ₽/мин"
+  links:
+    - label: Скачать приложение
+      color: primary
+      size: xl
+      icon: i-lucide-download
+      to: '#'
+    - label: Как это работает
+      size: xl
+      color: neutral
+      variant: soft
+      icon: i-lucide-circle-play
+      to: '#how-it-works'
+
+# Анимированный терминал — сценарий бронирования
+terminal:
+  lines:
+    - segments:
+        - text: "$ "
+          style: prompt
+        - text: "carshare"
+          style: cmd
+        - text: " find --nearby"
+          style: flag
+    - segments:
+        - text: "📍 Определяем местоположение..."
+          style: dim
+    - segments:
+        - text: "✓ Найдено "
+          style: success
+        - text: "12 авто"
+          style: cmd
+        - text: " в радиусе 500м"
+          style: dim
+    - segments:
+        - text: "🚗 Kia Rio • "
+          style: dim
+        - text: "2 мин пешком"
+          style: metric-good
+        - text: " • "
+          style: dim
+        - text: "12 ₽/мин"
+          style: primary
+    - segments:
+        - text: "🔓 Открываем автомобиль..."
+          style: dim
+        - text: " ✓"
+          style: success
+    - segments:
+        - text: "⏱ Поездка началась! "
+          style: success
+        - text: "Удачного пути 🛣️"
+          style: dim
+    - segments:
+        - text: " "
+          style: dim
+    - segments:
+        - text: "💡 Совет: "
+          style: dim
+        - text: "Завершите поездку на парковке, чтобы избежать штрафа"
+          style: url
+
+logos:
+  title: Партнёры и платёжные системы
+  items:
+    - i-simple-icons-yandex
+    - i-simple-icons-sberbank
+    - i-simple-icons-visa
+    - i-simple-icons-mastercard
+    - i-simple-icons-apple
+    - i-simple-icons-google
+
+features:
+  headline: Возможности
+  title: "Всё для удобной поездки."
+  description: От поиска авто до завершения поездки — один интерфейс, никаких скрытых платежей и сложных условий.
+  items:
+    - icon: i-lucide-map-pin
+      title: Авто рядом с вами
+      description: Карта показывает все свободные машины в реальном времени. Фильтруйте по типу топлива, цене и комплектации.
+    - icon: i-lucide-unlock
+      title: Открытие по Bluetooth
+      description: Никаких ключей и карт. Откройте автомобиль через приложение — замок сработает мгновенно.
+    - icon: i-lucide-shield-check
+      title: Страховка включена
+      description: КАСКО и ОСАГО уже в тарифе. При ДТП — поддержка 24/7 и помощь на дороге. Мы заботимся о вас постоянно.
+    - icon: i-lucide-gauge
+      title: Гибкие тарифы
+      description: Поминутно, почасово или абонемент на день. Платите только за время использования.
+    - icon: i-lucide-battery-charging
+      title: Электрокары в парке
+      description: Более 30% авто — электрические. Зарядка включена в тариф, заправляем сами.
+    - icon: i-lucide-headset
+      title: Поддержка 24/7
+      description: Чат, звонок или бот — поможем с любым вопросом: от проблем с открытием до ДТП.
+
+metrics:
+  headline: Цифры
+  title: "Нам доверяют поездки."
+  description: Работаем в 15 городах России, постоянно расширяем парк и улучшаем сервис на основе ваших отзывов.
+  items:
+    - value: "5 000+"
+      label: Авто в парке
+      class: "text-primary"
+    - value: "15"
+      label: Городов России
+      class: "text-info"
+    - value: "4.9★"
+      label: Рейтинг в приложениях
+      class: "text-success"
+    - value: "<30 сек"
+      label: Среднее время открытия
+      class: "text-warning"
+
+cta:
+  title: "Готовы поехать?\nПервая поездка — со скидкой 50%"
+  description: Скачайте приложение, пройдите быструю регистрацию и начинайте пользоваться машиной в ближайшие 15 минут. Без скрытых платежей.
+  command: "Регистрация по промокоду START50 даст вам скидку в 50% на первую аренду"
+  links:
+    - label: Скачать в App Store
+      color: primary
+      icon: i-simple-icons-appstore
+      to: '#'
+    - label: Скачать в Google Play
+      color: neutral
+      variant: soft
+      icon: i-simple-icons-googleplay
+      to: '#'
