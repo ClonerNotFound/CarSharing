@@ -1,3 +1,4 @@
+/* eslint-disable nuxt/nuxt-config-keys-order */
 export default defineNuxtConfig({
 
   modules: [
@@ -22,6 +23,13 @@ export default defineNuxtConfig({
 
   ui: {
     fonts: false
+  },
+
+  icon: {
+    customCollections: [{
+      prefix: 'custom',
+      dir: './app/assets/'
+    }]
   },
 
   compatibilityDate: '2025-01-15',
